@@ -1,0 +1,62 @@
+{
+  "generated_at": "2026-12-06T11:00:52Z",
+  "products": [
+    {
+      "id": "apexshock",
+      "label": "ApexShock",
+      "repo": "ApexShock",
+      "changelog": "https://github.com/BiosSystem/ApexShock/releases",
+      "cli": null,
+      "releases": [
+        {
+          "tag": "v0.3.1",
+          "name": "ApexShock v0.3.1 - 2D HDR Glow, Isometric Metal Obstacles & Volumetric VFX Overhaul",
+          "date": "2026-11-07",
+          "url": "https://github.com/BiosSystem/ApexShock/releases/tag/v0.3.1",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "ApexShock-v0.3.1-Bundle.zip",
+              "size": 62304290,
+              "url": "https://github.com/BiosSystem/ApexShock/releases/download/v0.3.1/ApexShock-v0.3.1-Bundle.zip"
+            },
+            {
+              "name": "ApexShock-v0.3.1.apk",
+              "size": 29146955,
+              "url": "https://github.com/BiosSystem/ApexShock/releases/download/v0.3.1/ApexShock-v0.3.1.apk"
+            },
+            {
+              "name": "ApexShock-v0.3.1.pck",
+              "size": 4851520,
+              "url": "https://github.com/BiosSystem/ApexShock/releases/download/v0.3.1/ApexShock-v0.3.1.pck"
+            }
+          ]
+        },
+        {
+          "tag": "v0.3.0",
+          "name": "ApexShock v0.3.0 - Solaris Rift 3D Visual Overhaul, Vanguard Roster & Overdrive Armory",
+          "date": "2026-11-07",
+          "url": "https://github.com/BiosSystem/ApexShock/releases/tag/v0.3.0",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "ApexShock-v0.3.0-Bundle.zip",
+              "size": 32488683,
+              "url": "https://github.com/BiosSystem/ApexShock/releases/download/v0.3.0/ApexShock-v0.3.0-Bundle.zip"
+            },
+            {
+              "name": "ApexShock-v0.3.0.apk",
+              "size": 28558161,
+              "url": "https://github.com/BiosSystem/ApexShock/releases/download/v0.3.0/ApexShock-v0.3.0.apk"
+            },
+            {
+              "name": "ApexShock-v0.3.0.pck",
+              "size": 4266096,
+              "url": "https://github.com/BiosSystem/ApexShock/releases/download/v0.3.0/ApexShock-v0.3.0.pck"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
