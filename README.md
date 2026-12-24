@@ -144,8 +144,16 @@ Release binaries are compiled with stripped GDScript bytecode (`.gdc`):
 
 ---
 
+## More from Bios System
+
+Current and earlier versions of ApexShock are on the [downloads page](https://bios-system.net/s/repo-apexshock-downloads).
+
+[Bios System](https://bios-system.net/s/repo-apexshock-site) also makes Hallpazz (production access that ends by itself),
+Mergepazz (pull request reviews on your own servers, coming soon), Workspace Manager
+(desks, rooms and parking on one floor plan) and Sniplink (short links and QR codes).
+
 ## License & Community
 
 - **License**: Released under the [MIT License](LICENSE).
 - **Bug Reports & Balance Feedback**: Open a ticket on the [GitHub Issues](https://github.com/BiosSystem/ApexShock/issues) page.
-- **Publisher**: Hosted and distributed by [BiosSystem](https://bios-system.net).
+- **Publisher**: Hosted and distributed by [BiosSystem](https://bios-system.net/s/repo-apexshock-site).
