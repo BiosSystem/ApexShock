@@ -4,6 +4,11 @@ All notable changes to ApexShock are documented in this file.
 
 The format is based on Keep a Changelog, and this project adheres to Semantic Versioning.
 
+## [Unreleased]
+
+### Added
+- Releases archive page under `docs/releases/`. (#1)
+
 ## [v0.4.0-alpha] - 2026-11-07
 
 ### Added
